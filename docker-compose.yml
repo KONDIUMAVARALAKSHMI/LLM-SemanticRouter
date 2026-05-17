@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  router:
+    build: .
+    image: llm-prompt-router
+    container_name: llm-prompt-router
+    env_file:
+      - .env
+    volumes:
+      # Persist the log file on your host machine
+      - ./logs:/app/logs
+    stdin_open: true   # keep STDIN open for interactive mode
+    tty: true          # allocate a pseudo-TTY for the CLI
