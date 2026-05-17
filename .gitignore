@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+logs/route_log.jsonl
+.DS_Store
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+VIDEO_SCRIPT.md
